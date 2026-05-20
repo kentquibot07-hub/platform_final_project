@@ -56,4 +56,4 @@ RUN chmod +x /entrypoint.sh
 # Railway sets $PORT at runtime; default to 8080 for local Docker
 EXPOSE 8080
 
-ENTRYPOINT ["/entrypoint.sh"]
+ENTRYPOINT ["/entrypoint.sh", "127.0.0.1:8080"]

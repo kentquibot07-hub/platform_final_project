@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: kent-project-app
+    container_name: final-project-app
     volumes:
       - .:/var/www/html
       - app_var:/var/www/html/var
@@ -21,7 +21,7 @@ services:
 
   db:
     image: mysql:8.0
-    container_name: kent-project-db
+    container_name: final-project-db
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
       MYSQL_DATABASE: ${MYSQL_DATABASE}
@@ -36,7 +36,7 @@ services:
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin
-    container_name: kent-project-phpmyadmin
+    container_name: final-project-phpmyadmin
     environment:
       PMA_HOST: db
       PMA_USER: ${MYSQL_USER}
